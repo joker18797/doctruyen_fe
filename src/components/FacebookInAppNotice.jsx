@@ -171,6 +171,16 @@ export default function FacebookInAppNotice() {
           Vui lòng mở bằng Safari/Chrome/Web Browser để tiếp tục đọc.
         </p>
 
+        {/* Nút tiếp tục đọc nổi bật đặt ngay bên trên */}
+        <button
+          type="button"
+          onClick={handleDismiss}
+          className="w-full py-4 px-4 mb-4 bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-600 hover:to-teal-600 active:scale-[0.99] text-white font-extrabold text-base sm:text-lg tracking-wide rounded-2xl shadow-lg shadow-emerald-500/30 transition-all duration-150 flex items-center justify-center gap-2"
+        >
+          <span>ẤN ĐỂ TIẾP TỤC ĐỌC</span>
+          <span className="text-lg leading-none">→</span>
+        </button>
+
         {/* Nút Mở bằng Chrome / Trình duyệt ngoài */}
         <button
           type="button"
@@ -251,18 +261,6 @@ export default function FacebookInAppNotice() {
             </>
           )}
         </button>
-
-        {/* Nút tiếp tục đọc trên FB nếu người dùng không muốn mở ngoài */}
-        <div className="mt-3.5 pt-2 border-t border-slate-100">
-          <button
-            type="button"
-            onClick={handleDismiss}
-            className="w-full py-2.5 px-3 rounded-xl text-[13px] font-semibold text-slate-500 hover:text-slate-800 hover:bg-slate-50 active:bg-slate-100 transition flex items-center justify-center gap-1.5"
-          >
-            <span>Tiếp tục đọc trên Facebook</span>
-            <span className="text-xs text-slate-400">→</span>
-          </button>
-        </div>
       </div>
     </div>
   );
